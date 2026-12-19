@@ -12,8 +12,8 @@ English below.
 
 ### ゲームをプレイする（Windows 10 / 11）
 
-* [MusashiGB の Releases](https://github.com/se1naxx/MusashiGB/releases)：エミュレータ本体。通常のゲームならこれだけで遊べます。
-* [etc_Plug-in の Releases](https://github.com/se1naxx/etc_Plug-in/releases)：追加プラグイン。GBメモリカートリッジ、コロコロカービィ、桃太郎コレクション2など、特殊なカートリッジを遊ぶ場合に必要です。
+* [MusashiGB のダウンロード](https://github.com/se1naxx/MusashiGB#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)：エミュレータ本体。通常のゲームならこれだけで遊べます。
+* [etc_Plug-in のダウンロード](https://github.com/se1naxx/etc_Plug-in/releases)：追加プラグイン。GBメモリカートリッジ、コロコロカービィ、桃太郎コレクション2など、特殊なカートリッジを遊ぶ場合に必要です。
 
 初めて使う方は[MusashiGB のダウンロード ](https://github.com/se1naxx/MusashiGB#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)と[etc_Plug-in の使い方 ](https://github.com/se1naxx/etc_Plug-in#%E4%BD%BF%E3%81%84%E6%96%B9)をご覧ください。
 
@@ -57,8 +57,8 @@ MusashiGB is a plugin-based emulator for the Game Boy and Game Boy Color, accomp
 
 ### Playing Games (Windows 10 / 11)
 
-- [MusashiGB Releases](https://github.com/se1naxx/MusashiGB/releases): The emulator itself. Most games can be played with just this download.
-- [etc_Plug-in Releases](https://github.com/se1naxx/etc_Plug-in/releases): Additional plugins for special cartridges, including GB Memory cartridges, Korokoro Kirby, and Momotaro Collection 2.
+- [MusashiGB Download](https://github.com/se1naxx/MusashiGB/releases): The emulator itself. Most games can be played with just this download.
+- [etc_Plug-in Download](https://github.com/se1naxx/etc_Plug-in/releases): Additional plugins for special cartridges, including GB Memory cartridges, Korokoro Kirby, and Momotaro Collection 2.
 
 If you're new to MusashiGB, start with the [Downloading MusashiGB](https://github.com/se1naxx/MusashiGB/releases) and [Using etc_Plug-in](https://github.com/se1naxx/etc_Plug-in#how-to-install) guides.
 
