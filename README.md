@@ -15,7 +15,7 @@ English below.
 * [MusashiGB の Releases](https://github.com/se1naxx/MusashiGB/releases)：エミュレータ本体。通常のゲームならこれだけで遊べます。
 * [etc_Plug-in の Releases](https://github.com/se1naxx/etc_Plug-in/releases)：追加プラグイン。GBメモリカートリッジ、コロコロカービィ、桃太郎コレクション2など、特殊なカートリッジを遊ぶ場合に必要です。
 
-初めて使う方は「MusashiGB のダウンロード」と「etc_Plug-in の使い方」をご覧ください。
+初めて使う方は[MusashiGB のダウンロード](https://github.com/se1naxx/MusashiGB#ダウンロード)と[etc_Plug-in の使い方](https://github.com/se1naxx/etc_Plug-in#使い方)をご覧ください。
 
 ### ROMを吸い出す
 
@@ -60,7 +60,7 @@ MusashiGB is a plugin-based emulator for the Game Boy and Game Boy Color, accomp
 - [MusashiGB Releases](https://github.com/se1naxx/MusashiGB/releases): The emulator itself. Most games can be played with just this download.
 - [etc_Plug-in Releases](https://github.com/se1naxx/etc_Plug-in/releases): Additional plugins for special cartridges, including GB Memory cartridges, Korokoro Kirby, and Momotaro Collection 2.
 
-If you're new to MusashiGB, start with the Downloading MusashiGB and Using etc_Plug-in guides.
+If you're new to MusashiGB, start with the [Downloading MusashiGB](https://github.com/se1naxx/MusashiGB#download) and [Using etc_Plug-in](https://github.com/se1naxx/etc_Plug-in#how-to-use) guides.
 
 ### Dumping Cartridge ROMs
 
