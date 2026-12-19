@@ -2,6 +2,8 @@
 
 English below.
 
+**性格悪く、正確に。**
+
 ゲームボーイの魅力を、そのままに。細部までこだわったエミュレーション。
 
 プラグイン方式を採用したゲームボーイ / ゲームボーイカラー エミュレータ「MusashiGB」と、その関連ツール群です。
@@ -44,6 +46,8 @@ English below.
 ---
 
 # MusashiGB Project
+
+*Honest to the hardware's quirks.*
 
 Experience the Game Boy as it was meant to be. Emulation with attention to every detail.
 
