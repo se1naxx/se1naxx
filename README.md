@@ -15,7 +15,7 @@ English below.
 * [MusashiGB の Releases](https://github.com/se1naxx/MusashiGB/releases)：エミュレータ本体。通常のゲームならこれだけで遊べます。
 * [etc_Plug-in の Releases](https://github.com/se1naxx/etc_Plug-in/releases)：追加プラグイン。GBメモリカートリッジ、コロコロカービィ、桃太郎コレクション2など、特殊なカートリッジを遊ぶ場合に必要です。
 
-初めて使う方は[MusashiGB のダウンロード](https://github.com/se1naxx/MusashiGB#ダウンロード)と[etc_Plug-in の使い方](https://github.com/se1naxx/etc_Plug-in#使い方)をご覧ください。
+初めて使う方は[MusashiGB のダウンロード ](https://github.com/se1naxx/MusashiGB#ダウンロード)と[etc_Plug-in の使い方 ](https://github.com/se1naxx/etc_Plug-in#使い方)をご覧ください。
 
 ### ROMを吸い出す
 
