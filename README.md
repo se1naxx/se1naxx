@@ -49,38 +49,38 @@ English below.
 
 *Honest to the hardware's quirks.*
 
-Experience the Game Boy as it was meant to be. Emulation with attention to every detail.
+Experience the Game Boy as it was meant to be, with emulation that pays attention to every detail.
 
-MusashiGB is a plugin-based Game Boy / Game Boy Color emulator, accompanied by a collection of related tools and utilities.
+MusashiGB is a plugin-based emulator for the Game Boy and Game Boy Color, accompanied by a suite of related tools.
 
 ## Getting Started
 
-### Game Emulation (Windows 10 / 11)
+### Playing Games (Windows 10 / 11)
 
-* [MusashiGB Releases](https://github.com/se1naxx/MusashiGB/releases): The emulator itself. Most games can be played with just this download.
-* [etc_Plug-in Releases](https://github.com/se1naxx/etc_Plug-in/releases): Additional plugins required for special cartridges, including GB Memory cartridges, Korokoro Kirby, and Momotaro Collection 2.
+- [MusashiGB Releases](https://github.com/se1naxx/MusashiGB/releases): The emulator itself. Most games can be played with just this download.
+- [etc_Plug-in Releases](https://github.com/se1naxx/etc_Plug-in/releases): Additional plugins for special cartridges, including GB Memory cartridges, Korokoro Kirby, and Momotaro Collection 2.
 
-For first-time setup, see the Downloading MusashiGB and Using etc_Plug-in guides.
+If you're new to MusashiGB, start with the Downloading MusashiGB and Using etc_Plug-in guides.
 
-### Cartridge ROM Dumping
+### Dumping Cartridge ROMs
 
-* GBxCart RW v1.3 → Chibi
-* CheapDumperJP / MusashiRipper → MusashiDumper
+- GBxCart RW v1.3 → Chibi
+- CheapDumperJP / MusashiRipper → MusashiDumper
 
 Both are plugins included in etc_Plug-in.
 
 ### Writing to GB Memory Cartridges
 
-* Muppi (etc_Plug-in plugin)
+- Muppi (a plugin for etc_Plug-in)
 
 ### Building Your Own Cartridge Dumper
 
-* [MusashiRipper](https://github.com/se1naxx/MusashiRipper): Firmware designed to run on a DIY cartridge dumper.
-* Once built, your dumper can be used through the MusashiDumper plugin in etc_Plug-in.
+- [MusashiRipper](https://github.com/se1naxx/MusashiRipper): Firmware for building and operating your own cartridge dumper.
+- Once built, your dumper can be used through the MusashiDumper plugin in etc_Plug-in.
 
-### More Information
+### Technical Details and Research
 
-For details on the emulator's inner workings and emulation accuracy, check out [MusashiGB-reports](https://github.com/se1naxx/MusashiGB-reports) and [MusashiGB-Puppy](https://github.com/se1naxx/MusashiGB-Puppy).
+For more information about the emulator's inner workings and emulation accuracy, see [MusashiGB-reports](https://github.com/se1naxx/MusashiGB-reports) and [MusashiGB-Puppy](https://github.com/se1naxx/MusashiGB-Puppy).
 
 ## Important Notes
 
