@@ -35,7 +35,7 @@ English below.
 * **ホタル**：パソコンの側。MusashiGB のプラグインです → [説明書](https://github.com/se1naxx/etc_Plug-in/blob/main/plugins/hotaru/README.md)
 * **ハチ**：機械の側。自分で組み立てる回路と、Arduino Uno のプログラムです → [MusashiIR](https://github.com/se1naxx/MusashiIR)
 
-**ホタルはドッグランにいます（もう少し遊ばせてね）。** 配布の zip に入るまで、お待ちください。
+**ホタルは、ドッグランから出てきました。** [etc_Plug-in の配布（v1.3.0 から）](https://github.com/se1naxx/etc_Plug-in/releases) に入っています。2026-12-24 に差し替えた MusashiGB 0.9.0a と一緒に使ってください。
 
 ### 吸い出し機を自作する
 
@@ -89,7 +89,7 @@ A game running inside the emulator and a real Game Boy exchanged KISS MAIL lette
 - **Hotaru**: the PC side, a plugin for MusashiGB → [Manual](https://github.com/se1naxx/etc_Plug-in/blob/main/plugins/hotaru/README_EN.md)
 - **Hachi**: the hardware side, a circuit you build yourself and a sketch for the Arduino Uno → [MusashiIR](https://github.com/se1naxx/MusashiIR)
 
-**Hotaru is at the dog park (let it play a little longer).** It will join the release zip later.
+**Hotaru is back from the dog park.** It is included in the [etc_Plug-in releases (v1.3.0 and later)](https://github.com/se1naxx/etc_Plug-in/releases). Use it with the MusashiGB 0.9.0a download replaced on December 24, 2026.
 
 ### Building Your Own Cartridge Dumper
 
