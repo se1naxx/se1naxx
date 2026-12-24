@@ -28,6 +28,15 @@ English below.
 
 * ムッピー（etc_Plug-in のプラグイン）
 
+### 本物のゲームボーイと、赤外線で手紙をやり取りする（開発中）
+
+エミュレータの中のゲームと本物のゲームボーイを、自作の赤外線の回路でつないで、KISS MAIL の手紙をやり取りできました（2026-12-23、ロボットポンコッツ）。
+
+* **ホタル**：パソコンの側。MusashiGB のプラグインです → [説明書](https://github.com/se1naxx/etc_Plug-in/blob/main/plugins/hotaru/README.md)
+* **ハチ**：機械の側。自分で組み立てる回路と、Arduino Uno のプログラムです → [MusashiIR](https://github.com/se1naxx/MusashiIR)
+
+**ホタルはドッグランにいます（もう少し遊ばせてね）。** 配布の zip に入るまで、お待ちください。
+
 ### 吸い出し機を自作する
 
 * [MusashiRipper](https://github.com/se1naxx/MusashiRipper)：自作の吸い出し機で動作するファームウェアです。
@@ -72,6 +81,15 @@ Both are plugins included in etc_Plug-in.
 ### Writing to GB Memory Cartridges
 
 - Muppi (a plugin for etc_Plug-in)
+
+### Exchanging Letters with a Real Game Boy by Infrared (in development)
+
+A game running inside the emulator and a real Game Boy exchanged KISS MAIL letters, linked by a homemade infrared circuit (December 23, 2026, with Robot Ponkottsu).
+
+- **Hotaru**: the PC side, a plugin for MusashiGB → [Manual](https://github.com/se1naxx/etc_Plug-in/blob/main/plugins/hotaru/README_EN.md)
+- **Hachi**: the hardware side, a circuit you build yourself and a sketch for the Arduino Uno → [MusashiIR](https://github.com/se1naxx/MusashiIR)
+
+**Hotaru is at the dog park (let it play a little longer).** It will join the release zip later.
 
 ### Building Your Own Cartridge Dumper
 
